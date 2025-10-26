@@ -1,0 +1,46 @@
+name: my_event_planner
+description: A new Flutter project.
+
+publish_to: "none" # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  flutter_riverpod: ^2.5.1
+
+  # Database Lokal
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # Path
+  path_provider: ^2.1.3
+
+  # Media
+  image_picker: ^1.1.2 # Untuk foto, video, kamera
+  video_player: ^2.8.6 # Untuk memutar video
+
+  # Utility
+  intl: ^0.19.0 # Untuk formatting tanggal
+  uuid: ^4.4.0 # Untuk ID unik
+
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Database Code Generation
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.10
+
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
